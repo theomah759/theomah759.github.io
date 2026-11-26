@@ -21,7 +21,7 @@ const SITE = {
   tagline: "Hi, I'm Theodore. I build cool things with robotics and mechanical design.",
   intro: "I'm a Mechanical and Robotics Engineer who wants to make the world a better place through thoughtful technology.",
   email: "theodoremah77@gmail.com",
-  resumeFile: "/images/Theodore_Mah_Resume.pdf",                  // put your PDF in the site folder with this name
+  resumeFile: "/images/Theodore_Mah_Resume_Full.pdf",                  // put your PDF in the site folder with this name
   photo: "/images/square_headshot.jpg",                                 // optional: path to your headshot, e.g. "images/me.jpg"
   showResumeDetails: false,                  // set true to show work/education/skills above the PDF
   links: [
