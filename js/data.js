@@ -15,19 +15,18 @@
    ============================================================ */
 
 const SITE = {
-  name: "Dhruv Madan",                       // your name (appears in nav + footer)
-  role: "Robotics Engineer",                 // short label under your name
-  location: "Greater Boston, MA",
-  tagline: "Hi, I'm Dhruv. I build cool things with robotics and software.",
-  intro: "I'm a Robotics engineer who wants to make the world a better place through thoughtful technology.",
-  email: "Dmadan@wpi.edu",
-  resumeFile: "/images/Dhruv_Madan_Resume.pdf",                  // put your PDF in the site folder with this name
+  name: "Theodore Mah",                       // your name (appears in nav + footer)
+  role: "Mechanical and Robotics Engineer",                 // short label under your name
+  location: "Greater Boston Area & Northern California",                 // optional: location under your name
+  tagline: "Hi, I'm Theodore. I build cool things with robotics and mechanical design.",
+  intro: "I'm a Mechanical and Robotics Engineer who wants to make the world a better place through thoughtful technology.",
+  email: "theodoremah77@gmail.com",
+  resumeFile: "/images/Theodore_Mah_Resume.pdf",                  // put your PDF in the site folder with this name
   photo: "/images/square_headshot.jpg",                                 // optional: path to your headshot, e.g. "images/me.jpg"
   showResumeDetails: false,                  // set true to show work/education/skills above the PDF
   links: [
-    { label: "GitHub",   url: "https://github.com/DhruvMadan05" },
-    { label: "LinkedIn", url: "https://linkedin.com/in/madan-dhruv/" },
-    { label: "Instagram", url: "https://www.instagram.com/dhruv.m_photos/" },
+    { label: "GitHub",   url: "https://github.com/theomah759" },
+    { label: "LinkedIn", url: "https://www.linkedin.com/in/theodore-mah/" },
   ],
 };
 
@@ -84,51 +83,22 @@ const PROJECTS = [
 const TIMELINE = [
   {
     type: "work",
-    title: "Teaching Assistant",
-    org: "Worceter Polytechnic Institute (WPI) - RBE 2020: Embedded Systems for Robotics",
-    start: 2025,
-    end: "Present",
-    startMonth: "Jan",
-    endMonth: "Present",
-    description: "",
-  },
-  {
-    type: "work",
-    title: "Robot Technician",
-    org: "Starship Technologies",
-    start: 2024,
-    end: 2026,
-    startMonth: "Feb",
-    endMonth: "Jun",
-    description: "",
-  },
-  {
-    type: "work",
-    title: "Systems Integration Intern",
-    org: "Johnson & Johnson MedTech",
+    title: "Robotics Instructor and Intern",
+    org: "Evodyne Robotics",
     start: 2026,
-    startMonth: "June",
-    end: "Present",
-    description: "",
-  },
-  {
-    type: "work",
-    title: "Software Engineer",
-    org: "Brooks Automation",
-    start: 2025,
     end: 2026,
-    startMonth: "May",
-    endMonth: "Feb",
+    startMonth: "Jun",
+    endMonth: "Jul",
     description: "",
   },
   {
     type: "work",
-    title: "Process Engineering Intern",
-    org: "Titleist Golf",
+    title: "Undergraduate Researcher",
+    org: "MEDMAIN, Worcester Polytechnic Institute (WPI)",
     start: 2024,
-    end: 2024,
-    startMonth: "May",
-    endMonth: "Aug",
+    end: 2025,
+    startMonth: "Jun",
+    endMonth: "Oct",
     description: "",
   },
   {
@@ -139,27 +109,29 @@ const TIMELINE = [
     startMonth: "Aug",
     end: 2027,
     endMonth: "May",
-    description: "Focus on robotics and automation.",
+    description: "Focus on mechanical and robotics design.",
   },
   {
     type: "education",
-    title: "M.S. Robotics Engineering",
-    org: "Worcester Polytechnic Institute (WPI)",
-    start: 2027,
-    end: 2027,
-    endMonth: "December",
-    description: "Focus on robotics and automation.",
-  },
-  {
-    type: "education",
-    title: "Minor in Computer Science",
+    title: "B.S. Mechanical Engineering",
     org: "Worcester Polytechnic Institute (WPI)",
     start: 2023,
     startMonth: "Aug",
     end: 2027,
     endMonth: "May",
-    description: "Focus on robotics and automation.",
+    description: "Focus on mechanical and robotics design.",
   },
+//   {
+//   type: "education",
+//   title: "M.S. Robotics Engineering",
+//   org: "Worcester Polytechnic Institute (WPI)",
+//   start: 2027,
+//   startMonth: "Aug",
+//   end: 2028,
+//   endMonth: "May",
+//   description: "Focus on mechanical and robotics design.",
+// },
+
 ];
 
 /* ------------------------- ABOUT ----------------------------
@@ -169,11 +141,8 @@ const TIMELINE = [
 --------------------------------------------------------------- */
 
 const ABOUT = [
-  "Hi, I'm Dhruv. I'm an undergraduate student at Worcester Polytechnic Institute (WPI) studying \
-  Robotics Engineering with a minor in Computer Science. I have a strong interest in robotics, automation,\
-   and software development. Currently based in the Greater Boston Area.",
-  "I have experience working in various roles in robotics or robotics adjacent sectors and am currently \
-  working as a Systems Integration Intern at Johnson & Johnson MedTech.",
+  "Hi, I'm Theodore. I'm an undergraduate student at Worcester Polytechnic Institute (WPI) studying Mechanical and Robotics Engineering. I have a strong interest in mechanical and robotic design. I’m at WPI during the school year and spend my breaks in California, and I'm open to roles in either place or elsewhere in the Northeast.",
+  "I have experience teaching robotics fundamentals, such as basic circuits and programming, and robotics R&D thanks to my internship at Evodyne Robotics. I am also working with a team to develop a 4 DoF robotic manipulator to position a cancer detecting camera developed by UC Irvine.",
 ];
 
 /* ------------------------- SKILLS ---------------------------

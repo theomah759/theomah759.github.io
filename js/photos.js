@@ -15,16 +15,13 @@
    ============================================================ */
 
 const PHOTOS = [
-  { src: "/Photography/90A3949.jpg", alt: "Denmark Flag", order: 5 },
-  { src: "/Photography/90A4145-HDR.jpg", alt: "Cherry Blossom trees", order: 1},
-  { src: "/Photography/90A4378.jpg", alt: "Highland Cow", order: 2 },
-  { src: "/Photography/MG_5531.jpg", alt: "Solar Eclipse", order: 3 },
-  { src: "/Photography/63DBC541823EEF4145581F2763646120.jpg", alt: "Humayun’s Tomb", order: 1},
-  { src: "/Photography/390A0459.jpg", alt: "Lyn Lapid", order: 1 },
-  { src: "/Photography/390A3052.jpg", alt: "Pyramids", order: 2 },
-  { src: "/Photography/IMG_0578.jpg", alt: "Sunset", order: 10 },
-  { src: "/Photography/IMG_2527.jpg", alt: "Moon", order: 10 },
-  {src: "/Photography/IMG_2315_Original.jpg", alt: "Snowflake"},
-  {src: "/Photography/IMG_5255.jpg", alt: "fall colors"},
-  {src: "/Photography/IMG_9876.jpg", alt: "Snow"},
+  { src: "/art/Amber.jpg", alt: "Amber", order: 7 },
+  { src: "/art/Ayaka.jpg", alt: "Ayaka", order: 3 },
+  { src: "/art/Bamboo.jpg", alt: "Bamboo", order: 5 },
+  { src: "/art/Feixiao Axe.jpg", alt: "Feixiao Axe", order: 1 },
+  { src: "/art/Firefly Sword.jpg", alt: "Firefly Sword", order: 6 },
+  { src: "/art/Hina.jpg", alt: "Hina", order: 2 },
+  { src: "/art/Khaslana.jpg", alt: "Khaslana", order: 4 },
+  { src: "/art/Moon Sword.jpg", alt: "Moon Sword", order: 8 },
+  { src: "/art/Trailblazer Baseball Bat.jpg", alt: "Trailblazer Baseball Bat", order: 9 },
 ];

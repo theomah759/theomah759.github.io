@@ -19,7 +19,7 @@
     ["/resume/", "Resume"],
     ["/timeline/", "Timeline"],
     ["/projects/", "Projects"],
-    ["/photography/", "Photography"],
+    ["/art/", "Art"],
   ];
 
   function currentPage() {
