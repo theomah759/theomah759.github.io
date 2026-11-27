@@ -46,24 +46,118 @@ const SITE = {
 
 const PROJECTS = [
   {
-    title: "WIP",
-    subtitle: "WIP",
-    year: "2025",
-    tags: ["Python"],
+    title: "Robot Assisted Imaging of Skin Diseases",
+    subtitle: "4-DoF gantry to position a melanoma-detecting camera",
+    year: "2026 - Present",
+    tags: ["Onshape", "SolidWorks", "FEA", "Gantry Design"],
     accent: "teal",
-    icon: "chart-bar",
+    icon: "microscope",
     description:
-      "WIP",
+      "My Major Qualifying Project at WPI, done under faculty guidance. I'm designing a gantry manipulator to position a published melanoma-detecting camera, at the request of the UC Irvine lab that developed it.",
     highlights: [
-      "WIP",
-      "WIP",
+      "Developing the CAD model for a 4-DoF gantry in Onshape, driven by three linear actuators and a stepper motor",
+      "Running FEA in SolidWorks to verify that the bearing-supported camera shaft can carry the camera load",
     ],
-    links: [
-      { label: "View on GitHub", url: "https://github.com/yourusername/project" },
-      { label: "Live demo", url: "https://example.com" },
+    links: [{ label: "Check out the CAD (Work in Progress)", url: "https://cad.onshape.com/documents/5af750808be0220756c62009/w/d0d73530bacc647562111a0a/e/46bbffab2bad2464aefe0654?renderMode=0&uiState=6b08ff3f75ef599fdaace753" }],
+    images: [],
+  },
+  {
+    title: "Published Paper: Intestinal Phantom",
+    subtitle: "Co-author, Bioengineering (2026)",
+    year: "2026",
+    tags: ["Publication", "Bioengineering", "3D Printing"],
+    accent: "blue",
+    icon: "file-text",
+    description:
+      "Rohit Dey, Jiaming Du, Theodore Mah, et al. \"Fabrication of an Anatomically Realistic Intestinal Phantom with Villous Microstructure.\" Bioengineering, 2026, 13 (8), 943.",
+    highlights: [],
+    links: [{ label: "Read the paper", url: "https://www.mdpi.com/2306-5354/13/8/943" }],
+    images: [],
+  },
+  {
+    title: "4-DoF Robot Arm Manipulator",
+    subtitle: "Autonomous arm with vision-based object sorting",
+    year: "2025",
+    tags: ["Python", "Kinematics", "Computer Vision", "Trajectory Generation"],
+    accent: "blue",
+    icon: "robot",
+    description:
+      "A fully autonomous 4-DoF robotic arm that sorts objects with high precision. Built at WPI from August to October 2025.",
+    highlights: [
+      "Programmed a fully autonomous 4-DoF arm with high-precision object sorting",
+      "Implemented forward and inverse kinematics and trajectory generation for smooth, accurate motion",
+      "Developed real-time vision-based control with 95% detection and tracking accuracy",
     ],
-    images: ["sample-project.svg"],
-  }
+    links: [{ label: "Check out the repository", url: "https://github.com/theomah759/4-DoF-Robot-Arm-Manipulator" }],
+    images: [],
+  },
+  {
+    title: "Warehouse Management Robot",
+    subtitle: "Five-bar linkage robot with a rack-and-pinion gripper",
+    year: "2025",
+    tags: ["SolidWorks", "FEA", "Mechanism Design", "Manufacturing"],
+    accent: "coral",
+    icon: "building-warehouse",
+    description:
+      "A robot for moving boxes, designed and built at WPI from January to March 2025.",
+    highlights: [
+      "Developed five-bar linkages and calculated inverse kinematics and gearbox ratios in SolidWorks",
+      "Manufactured a rack-and-pinion actuated gripper that handled boxes with a 95% success rate",
+      "Ran FEA on the gripper to validate its structural integrity before manufacturing",
+    ],
+    links: [{ label: "Check out the CAD", url: "https://cad.onshape.com/documents/3b63e9b59a3c28edd9ff4bf5/w/f7959369db441a52c140e4c1/e/c4e0bdbade4171f0f8a1ccb8?renderMode=0&uiState=6b08fb8e81ebe2e1f3036125" }],
+    images: [],
+  },
+  {
+    title: "Industrial Robotics Course Projects",
+    subtitle: "Pick-and-place on a FANUC M-1iA and a Universal Robots UR5",
+    year: "2026 - Present",
+    tags: ["FANUC", "Universal Robots", "ROBOGUIDE", "Sensing"],
+    accent: "purple",
+    icon: "settings-automation",
+    description:
+      "Projects from my Industrial Robotics course at WPI, programming two industrial robots.",
+    highlights: [
+      "Programmed pick-and-place routines for both a FANUC M-1iA and a Universal Robots UR5",
+      "Integrated conveyor belt sensing and tracking for the UR5 and a metal detection sensor for the M-1iA",
+    ],
+    links: [],
+    images: [],
+  },
+  {
+    title: "Autonomous Trash Collection Robot",
+    subtitle: "Arduino robot that finds, picks up, weighs and dumps trash",
+    year: "2025",
+    tags: ["Arduino", "OpenMV", "PID Control", "Sensor Fusion"],
+    accent: "amber",
+    icon: "trash",
+    description:
+      "A robot that locates, picks up, weighs and dumps trash on its own. Built at WPI from March to May 2025.",
+    highlights: [
+      "Programmed the robot to locate, pick up, weigh and dump trash using Arduino",
+      "Integrated object detection with April Tags and OpenMV, reaching a 90% detection rate",
+      "Implemented PID control, complementary filters and bias correction, improving robot control by 75%",
+    ],
+    links: [{ label: "Check out the repository", url: "https://github.com/theomah759/Autonomous-Trash-Collection-Robot" }],
+    images: [],
+  },
+  {
+    title: "Double Pipe Heat Exchanger Upgrade",
+    subtitle: "Water recycling and chiller upgrade that cut water use",
+    year: "2025",
+    tags: ["Heat Transfer", "Arduino", "Process Improvement"],
+    accent: "teal",
+    icon: "temperature",
+    description:
+      "An upgrade to a double pipe heat exchanger at WPI, completed from October to December 2025.",
+    highlights: [
+      "Saved an estimated 3,200 gallons of water per year by recycling the cold water flow instead of using a faucet",
+      "Improved heat transfer efficiency by 10% by adding a water chiller to the recycled cold water",
+      "Upgraded the Arduino temperature reader's wire management and user interface for safety and appearance",
+    ],
+    links: [{ label: "Check out the Arduino housing CAD", url: "https://cad.onshape.com/documents/89ae1510661b9e0d9114ac23/w/09fbe43e826428f67f4a8021/e/2b010262fc1fc323cf9af90c?renderMode=0&uiState=6b08f9c1503ba57d1acb2aa0" }],
+    images: [],
+  },
 ];
 
 /* ------------------------- TIMELINE -------------------------
@@ -89,7 +183,7 @@ const TIMELINE = [
     end: 2026,
     startMonth: "Jun",
     endMonth: "Jul",
-    description: "",
+    description: "Developed inverse kinematics control for bipedal robot, taught robotics fundamentals to 40+ students",
   },
   {
     type: "work",
@@ -99,21 +193,11 @@ const TIMELINE = [
     end: 2025,
     startMonth: "Jun",
     endMonth: "Oct",
-    description: "",
+    description: "Developed retainer rings to create realistic intestinal phantoms for Takeda Pharmaceutical, co-authored a paper published in Bioengineering.",
   },
   {
     type: "education",
-    title: "B.S. Robotics Engineering",
-    org: "Worcester Polytechnic Institute (WPI)",
-    start: 2023,
-    startMonth: "Aug",
-    end: 2027,
-    endMonth: "May",
-    description: "Focus on mechanical and robotics design.",
-  },
-  {
-    type: "education",
-    title: "B.S. Mechanical Engineering",
+    title: "B.S. Mechanical and Robotics Engineering",
     org: "Worcester Polytechnic Institute (WPI)",
     start: 2023,
     startMonth: "Aug",
@@ -141,8 +225,8 @@ const TIMELINE = [
 --------------------------------------------------------------- */
 
 const ABOUT = [
-  "Hi, I'm Theodore. I'm an undergraduate student at Worcester Polytechnic Institute (WPI) studying Mechanical and Robotics Engineering. I have a strong interest in mechanical and robotic design. I’m at WPI during the school year and spend my breaks in California, and I'm open to roles in either place or elsewhere in the Northeast.",
-  "I have experience teaching robotics fundamentals, such as basic circuits and programming, and robotics R&D thanks to my internship at Evodyne Robotics. I am also working with a team to develop a 4 DoF robotic manipulator to position a cancer detecting camera developed by UC Irvine.",
+  "Hi, I'm Theodore. I'm an undergraduate student at Worcester Polytechnic Institute (WPI) studying Mechanical and Robotics Engineering. I have a strong interest in mechanical and robotic design. I'm at WPI during the school year and spend my breaks in California, and I'm open to roles in either place or elsewhere in the Northeast.",
+  "I have experience teaching robotics fundamentals, such as basic circuits and programming, and robotics R&D thanks to my internship at Evodyne Robotics. I am also working with a team to develop a 4 DoF gantry to position a melanoma-detecting camera developed by UC Irvine.",
 ];
 
 /* ------------------------- SKILLS ---------------------------
